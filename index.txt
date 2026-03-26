@@ -1,3 +1,4 @@
 This is HTML page
 This is a new branch feature
 This is a switched branch
+This is a hotfix branch
