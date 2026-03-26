@@ -1,1 +1,2 @@
 This is HTML page
+This is a new branch feature
